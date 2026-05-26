@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+Ale_Magar_Ridam/__init__.py
+Ale_Magar_Ridam/calculator.py
+Ale_Magar_Ridam.egg-info/PKG-INFO
+Ale_Magar_Ridam.egg-info/SOURCES.txt
+Ale_Magar_Ridam.egg-info/dependency_links.txt
+Ale_Magar_Ridam.egg-info/top_level.txt
